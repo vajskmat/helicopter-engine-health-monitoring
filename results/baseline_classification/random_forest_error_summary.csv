@@ -1,0 +1,3 @@
+Experiment,TN,FP,FN,TP,Total errors,Error rate (%),Mean fault probability (errors)
+E2_region_b_evaluation,51195,48,101,41429,149,0.16060707317861878,0.4630231804682565
+E3_region_b_training,51189,54,99,41431,153,0.16491867245858172,0.45642722346757925

@@ -1,0 +1,4 @@
+Model,Experiment,Training observations,Validation observations,Accuracy,Balanced Accuracy,Precision,Recall,F1,ROC-AUC,Log Loss,Brier Score
+Dummy Prior,E1_baseline,594016,148609,0.5976286765942843,0.5,0.0,0.0,0.0,0.5,0.6739636185660864,0.24046968568630087
+Dummy Prior,E2_region_b_evaluation,594016,92773,0.5523482047578498,0.5,0.0,0.0,0.0,0.5,0.6916839775753627,0.24921849096025184
+Dummy Prior,E3_region_b_training,371223,92773,0.5523482047578498,0.5,0.0,0.0,0.0,0.5,0.687660403456403,0.24726161739771146

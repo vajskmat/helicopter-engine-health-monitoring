@@ -1,0 +1,4 @@
+Error type,Count,Mean confidence,Median confidence,Confidence >= 0.9
+False positive,54,0.5813910134405277,0.541607468919969,0
+False negative,99,0.6117348437903924,0.5743082611832612,0
+All errors,153,0.6010252566080871,0.5715676692588457,0
