@@ -1,0 +1,16 @@
+Experiment,Metric,Uncertainty,Distribution,Value
+E1,NLL,Heteroscedastic,Gaussian,-1.5269585872401201
+E1,NLL,Heteroscedastic,Student-t,-1.5269585847643796
+E1,CRPS,Heteroscedastic,Gaussian,0.04426351843231914
+E1,CRPS,Heteroscedastic,Student-t,0.04426351907328408
+E1,Competition regression score,Homoscedastic,Gaussian,0.8010430299200231
+E2,NLL,Heteroscedastic,Gaussian,-1.694816427636677
+E2,NLL,Heteroscedastic,Student-t,-1.694816429439367
+E2,CRPS,Heteroscedastic,Gaussian,0.03732768434072684
+E2,CRPS,Heteroscedastic,Student-t,0.0373276846503972
+E2,Competition regression score,Homoscedastic,Gaussian,0.8382677445668889
+E3,NLL,Heteroscedastic,Gaussian,-2.062408830523809
+E3,NLL,Heteroscedastic,Student-t,-2.0624088320325504
+E3,CRPS,Heteroscedastic,Gaussian,0.027210172676794403
+E3,CRPS,Heteroscedastic,Student-t,0.027210172472634974
+E3,Competition regression score,Homoscedastic,Gaussian,0.82730760728272
