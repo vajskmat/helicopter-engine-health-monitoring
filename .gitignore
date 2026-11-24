@@ -18,3 +18,9 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Submission files
+/submissions
+
+# Images in results folder
+/results/baseline_submission/*.png

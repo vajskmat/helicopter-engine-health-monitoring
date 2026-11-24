@@ -1,0 +1,2 @@
+Rank,Classification model,Regression model,Samples,Classification score,Regression score,Combined score,Normalized combined score
+1,Global Random Forest,Global Gaussian,92773,0.9785507606560198,0.8382677445668891,1.8168185052229089,0.9084092526114544
