@@ -27,3 +27,6 @@ __pycache__/
 
 # Checkpoints
 /results/extended_validation_strategy/checkpoints/
+
+# Splits
+/data/splits/
