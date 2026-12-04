@@ -23,7 +23,10 @@ __pycache__/
 /submissions
 
 # Images in results folder
-/results/baseline_submission/*.png
+/results/**/*.png
+
+# CSVs in results folder
+/results/**/*.csv
 
 # Checkpoints
 /results/extended_validation_strategy/checkpoints/
